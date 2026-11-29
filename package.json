@@ -1,0 +1,14 @@
+{
+  "name": "latihan-dependensi-build",
+  "version": "1.0.0",
+  "description": "Aplikasi layanan API standar untuk praktikum pengelolaan dependensi dan build",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "lint": "node --check index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.18.2"
+  }
+}
